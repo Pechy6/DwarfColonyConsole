@@ -1,0 +1,14 @@
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/bin/Debug/net9.0/DwarfColony
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/bin/Debug/net9.0/DwarfColony.deps.json
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/bin/Debug/net9.0/DwarfColony.runtimeconfig.json
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/bin/Debug/net9.0/DwarfColony.dll
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/bin/Debug/net9.0/DwarfColony.pdb
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/obj/Debug/net9.0/DwarfColony.GeneratedMSBuildEditorConfig.editorconfig
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/obj/Debug/net9.0/DwarfColony.AssemblyInfoInputs.cache
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/obj/Debug/net9.0/DwarfColony.AssemblyInfo.cs
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/obj/Debug/net9.0/DwarfColony.csproj.CoreCompileInputs.cache
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/obj/Debug/net9.0/DwarfColony.dll
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/obj/Debug/net9.0/refint/DwarfColony.dll
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/obj/Debug/net9.0/DwarfColony.pdb
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/obj/Debug/net9.0/DwarfColony.genruntimeconfig.cache
+/Users/patrikpech/Desktop/Programming/OOP/DwarfColony/obj/Debug/net9.0/ref/DwarfColony.dll
